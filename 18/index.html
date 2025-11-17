@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closure</title>
+</head>
+<body>
+    <script>
+        //a closure is an inner function inside an outer function which has access to outer functions variables, calling outer function returns inner function.
+        function adder(num){
+            function add(b){
+                console.log(num+b);
+            }
+            return add;
+        }
+        let a = adder(5);
+        a(6)
+        // changing font size and increasing counter example
+    </script>
+</body>
+</html>

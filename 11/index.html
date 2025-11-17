@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Query Selector</title>
+</head>
+<body>
+    <nav class="block">
+        <p class="paragraph">Welcome!</p>
+    </nav>
+    <div class="block">
+        <h4>hey my name is <span id="username">Lily</span></h4>
+        <p class="paragraph">here is code</p>
+        <pre><code>console.log('hey')</code></pre>
+    </div>
+    <script>
+        //query selector - first element, querySelectorAll
+        /* tag name, id #, class .   */
+        const body = document.querySelector('div')
+        console.log(body)
+        //body.innerHTML = "<h1>Hacked!!!</h1>"
+        //body.innerHTML = "<h1>Hacked!!!</h1>"
+        console.log(body.innerHTML)
+        const name = document.querySelector('#username')
+        name.innerText= 'L'
+        const c = document.querySelector('.block')
+        c.innerHTML = 'TOM'
+        const d = document.querySelector('pre code')
+        d.innerHTML = 'man'
+        // quertSelectorAll gives an array and can be accessed using forEach
+    </script>
+    
+</body>
+</html>

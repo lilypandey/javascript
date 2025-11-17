@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Event Listener</title>
+</head>
+<body>
+    <nav class="block">
+        <p class="paragraph">Welcome!</p>
+    </nav>
+    <div class="block">
+        <h4 id="name-block">hey my name is <span class="red-color" id="username">Lily</span></h4>
+        <p class="paragraph">here is code</p>
+        <pre><code>console.log('hey')</code></pre>
+    </div>
+    <div id="create"></div>
+    <button id="clickButton">Click me</button>
+    <button id="createfordiv">Here</button>
+    <script>
+        const el = document.getElementById('clickButton')
+        function handleButtonClick(){
+            console.log("clicked");
+            alert("clicked");
+        }
+        el.addEventListener("click", ()=>{
+            console.log('Hacked');
+        })
+        el.addEventListener("click", ()=>{
+            document.getElementById('name-block').style.background='red'
+        })
+
+        /*const allChildren = document.querySelector('body').children
+        for(let i=0;i<allChildren.length;i++){
+            allChildren.item(i).addEventListener('click', () => allChildren.item(i).remove())
+        }*/
+       const b = document.getElementById('createfordiv');
+       const d = document.getElementById('create');
+       b.addEventListener('click',()=>{
+        const e = document.createElement('h1');
+        e.innerText = 'Conrad';
+        d.appendChild(e)
+       })
+        
+    </script>
+    
+</body>
+</html>

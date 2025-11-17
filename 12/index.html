@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - GetElementById</title>
+    <style>
+        .red-color{
+            color: red
+        }
+        .underline{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <nav class="block">
+        <p class="paragraph">Welcome!</p>
+    </nav>
+    <div class="block">
+        <h4>hey my name is <span class="red-color" id="username">Lily</span></h4>
+        <p class="paragraph">here is code</p>
+        <pre><code>console.log('hey')</code></pre>
+    </div>
+    <script>
+        const el = document.getElementById('username');
+        el.innerHTML='Lola'
+        el.classList.add('red-color', 'underline')
+        el.style.color = "grey"
+        const elements = document.getElementsByClassName('block');
+        for(let i=0;i<elements.length;i++){
+            elements.item(i).remove('block');
+        }
+    </script>
+    
+</body>
+</html>

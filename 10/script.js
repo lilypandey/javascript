@@ -1,0 +1,5 @@
+alert("Hey!")
+prompt("Name")
+window.console.log("Lily")
+console.log(document.title)
+document.write("I am")
